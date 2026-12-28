@@ -1,0 +1,38 @@
+{
+  "name": "xhs-cps-calculator",
+  "version": "1.0.2",
+  "description": "小红书佣金测算怎么做？面向小红书电商与渠道运营负责人的带货佣金与结算测算器 Skill。覆盖小红书运营中的佣金测算、结算核对、带货佣金、分成核对、佣金异常、结算台账等高频问题；",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "xhs-cps-calculator",
+    "plugin_name": "小红书带货佣金与结算测算器",
+    "skill_id": "xhs-cps-calculator",
+    "skill_name": "小红书带货佣金与结算测算器",
+    "task_label": "佣金测算"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "小红书",
+    "小红书运营",
+    "种草",
+    "笔记",
+    "私域运营",
+    "xiaohongshu",
+    "rednote",
+    "xhs",
+    "佣金测算",
+    "结算核对",
+    "带货佣金",
+    "分成核对",
+    "结算台账"
+  ]
+}
